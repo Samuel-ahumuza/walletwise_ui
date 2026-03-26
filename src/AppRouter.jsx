@@ -58,7 +58,7 @@ export default function AppRouter() {
     <Router>
       <Routes>
         {/* Public */}
-        <Route path="/login" element={<Login setToken={setToken} />} />
+        <Route path="/login" element={<Login onLogin={setToken} />} />
         <Route path="/register" element={<Register />} />
 
         {/* Root redirect */}

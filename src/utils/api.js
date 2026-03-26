@@ -36,7 +36,8 @@
  * Base URL for every API request.
  * Change this once to point the entire app at a different server.
  * In production you would use an environment variable:
- *   const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+ *   const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3000/
+ * api';
  */
 const API_BASE = 'http://localhost:3000/api';
 
@@ -110,7 +111,7 @@ const request = async (url, options = {}) => {
  * @param {{ username: string, password: string }} credentials
  * @returns {Promise<{ token: string, user: object }>}
  */
-export const login = ({ username, password }) =>
+export const login = (username, password) =>
   request(`${API_BASE}/login`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
